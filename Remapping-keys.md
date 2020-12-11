@@ -4,7 +4,7 @@ For some background on how VS Code handles key remapping, please see [this page]
 
 # Remapping via `.vimrc`
 
-Please see [this page](wiki/.vimrc) for details.
+Please see [this page](.vimrc) for details.
 
 # Remapping via `settings.json`
 
