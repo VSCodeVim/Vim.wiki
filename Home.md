@@ -1,4 +1,6 @@
-# Basic Documents
+# VSCodeVim Wiki
+
+## Basic Documents
 * [**INDEX**](https://github.com/VSCodeVim/Vim)
 * [ReadMe](https://github.com/VSCodeVim/Vim/blob/master/README.md)
 * [RoadMap](https://github.com/VSCodeVim/Vim/blob/master/ROADMAP.md)
@@ -8,12 +10,6 @@
 * [License](https://github.com/VSCodeVim/Vim/blob/master/LICENSE)
 * [FAQ](https://github.com/VSCodeVim/Vim#-faq)
 
-# For Beginners
+## For Beginners
 * [**Install**](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim)
 * [Community](https://vscodevim.slack.com)
-
-# Useful Resources
-* https://www.barbarianmeetscoding.com/boost-your-coding-fu-with-vscode-and-vim/cheatsheet
-
-# ETC
-* Neovim Integration is Possible. [Check it out.](https://github.com/VSCodeVim/Vim#%EF%B8%8F-settings)
