@@ -98,7 +98,7 @@ Usage examples:
 - `gc` - toggles line comment. For example `gcc` to toggle line comment for current line and `gc2j` to toggle line comments for the current line and the next two lines.
 - `gC` - toggles block comment. For example `gCi)` to comment out everything within parentheses.
 
-### vim-indent-object
+## vim-indent-object
 
 Based on [vim-indent-object](https://github.com/michaeljsmith/vim-indent-object), it allows for treating blocks of code at the current indentation level as text objects. Useful in languages that don't use braces around statements (e.g. Python).
 
