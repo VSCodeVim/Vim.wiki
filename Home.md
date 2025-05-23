@@ -1,5 +1,7 @@
 # VSCodeVim Wiki
 
+> :warning: This is *very* work-in-progress. PRs to the wiki are extremely welcome!
+
 ## Basic Documents
 * [**INDEX**](https://github.com/VSCodeVim/Vim)
 * [ReadMe](https://github.com/VSCodeVim/Vim/blob/master/README.md)
