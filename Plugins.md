@@ -1,3 +1,5 @@
+# 🔌 Emulated Plugins
+
 ## vim-airline
 
 > :warning: There are performance implications to using this plugin. In order to change the status bar, we override the configurations in your workspace settings.json which results in increased latency and a constant changing diff in your working directory (see [issue#2124](https://github.com/VSCodeVim/Vim/issues/2124)).
