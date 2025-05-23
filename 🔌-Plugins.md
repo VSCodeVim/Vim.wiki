@@ -1,6 +1,4 @@
-## 🔌 Emulated Plugins
-
-### vim-airline
+## vim-airline
 
 > :warning: There are performance implications to using this plugin. In order to change the status bar, we override the configurations in your workspace settings.json which results in increased latency and a constant changing diff in your working directory (see [issue#2124](https://github.com/VSCodeVim/Vim/issues/2124)).
 
@@ -21,7 +19,7 @@ Change the color of the status bar based on the current mode. Once enabled, conf
     "vim.statusBarColors.surroundinputmode": "#007ACC",
 ```
 
-### vim-easymotion
+## vim-easymotion
 
 Based on [vim-easymotion](https://github.com/easymotion/vim-easymotion) and configured through the following settings:
 
@@ -68,7 +66,7 @@ The difference is character count required for search.
 For example, `<leader><leader> 2s <char><char>` requires two characters, and search by two characters.
 This mapping is not a standard mapping, so it is recommended to use your custom mapping.
 
-### vim-surround
+## vim-surround
 
 Based on [surround.vim](https://github.com/tpope/vim-surround), the plugin is used to work with surrounding characters like parentheses, brackets, quotes, and XML tags.
 
@@ -91,7 +89,7 @@ Some examples:
 - `"test"` with cursor inside quotes type `ds"` to end up with `test`
 - `"test"` with cursor inside quotes type `cs"t` and enter `123>` to end up with `<123>test</123>`
 
-### vim-commentary
+## vim-commentary
 
 Similar to [vim-commentary](https://github.com/tpope/vim-commentary), but uses the VS Code native _Toggle Line Comment_ and _Toggle Block Comment_ features.
 
@@ -112,7 +110,7 @@ Provided there is a new line between the opening and closing braces / tag, it ca
 | `<operator>ai` | This indentation level and the line above (think `if` statements in Python)                          |
 | `<operator>aI` | This indentation level, the line above, and the line after (think `if` statements in C/C++/Java/etc) |
 
-### vim-sneak
+## vim-sneak
 
 Based on [vim-sneak](https://github.com/justinmk/vim-sneak), it allows for jumping to any location specified by two characters.
 
@@ -130,7 +128,7 @@ Once sneak is active, initiate motions using the following commands. For operato
 | `<operator>z<char><char>` | Perform `<operator>` forward to the first occurrence of `<char><char>`  |
 | `<operator>Z<char><char>` | Perform `<operator>` backward to the first occurrence of `<char><char>` |
 
-### CamelCaseMotion
+## CamelCaseMotion
 
 Based on [CamelCaseMotion](https://github.com/bkad/CamelCaseMotion), though not an exact emulation. This plugin provides an easier way to move through camelCase and snake_case words.
 
@@ -149,7 +147,7 @@ Once CamelCaseMotion is enabled, the following motions are available:
 
 By default, `<leader>` is mapped to `\`, so for example, `d2i\w` would delete the current and next camelCase word segment.
 
-### Input Method
+## Input Method
 
 Disable input method when exiting Insert Mode.
 
@@ -209,7 +207,7 @@ Any third-party program can be used to switch input methods. The following will 
 
 The `{im}` argument above is a command-line option that will be passed to `im-select` denoting the input method to switch to. If using an alternative program to switch input methods, you should add a similar option to the configuration. For example, if the program's usage is `my-program -s imKey` to switch input method, the `vim.autoSwitchInputMethod.switchIMCmd` should be `/path/to/my-program -s {im}`.
 
-### ReplaceWithRegister
+## ReplaceWithRegister
 
 Based on [ReplaceWithRegister](https://github.com/vim-scripts/ReplaceWithRegister), an easy way to replace existing text with the contents of a register.
 
@@ -225,7 +223,7 @@ Once active, type `gr` (say "go replace") followed by a motion to describe the t
 | `[count]["a]grr`        | Replace the \[count\] lines or current line with the contents of the specified register |
 | `{Visual}["a]gr`        | Replace the selection with the contents of the specified register                       |
 
-### vim-textobj-entire
+## vim-textobj-entire
 
 Similar to [vim-textobj-entire](https://github.com/kana/vim-textobj-entire).
 
@@ -240,7 +238,7 @@ Usage examples:
 - `yie` - will yank the buffer content except leading and trailing blank lines.
 - `gUae` - transform the whole buffer to uppercase.
 
-### vim-textobj-arguments
+## vim-textobj-arguments
 
 Similar to the argument text object in [targets.vim](https://github.com/wellle/targets.vim). It is an easy way to deal with arguments inside functions in most programming languages.
 
